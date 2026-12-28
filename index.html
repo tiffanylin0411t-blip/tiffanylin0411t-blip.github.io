@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Machine Learning Portfolio</title><link rel="stylesheet" href="assets/style.css"></head><body><header><span class="t">林庭羽 ML Portfolio</span><a href="index.html">首頁</a><a href="w12.html">W12 RNN</a><a href="w15.html">W15 時間序列</a><a href="temperature.html">期末報告</a><a href="resume.html">履歷</a></header><main>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Machine Learning Portfolio</title><link rel="stylesheet" href="assets/style.css"></head><body><header><span class="t">林庭羽 ML Portfolio</span><a href="index.html">首頁</a><a href="midterm.html">期中報告</a><a href="w12.html">W12 RNN</a><a href="w14.html">W14 CNN</a><a href="w15.html">W15 時間序列</a><a href="temperature.html">期末報告</a><a href="resume.html">履歷</a></header><main>
 <h1>Machine Learning Portfolio</h1>
 <p>我是林庭羽，輔仁大學臨床心理學系。這是我在「機器學習」課程的學習歷程網站，每個單元的作業和報告都會整理在這裡，之後會持續更新。</p>
 <h2>課程資訊</h2>
@@ -6,10 +6,12 @@
 <h2>學習目標</h2>
 <ul><li><strong>懂問題</strong>：把問題轉成機器學習任務</li><li><strong>懂資料</strong>：分清楚特徵 X、目標 Y、訓練與測試</li><li><strong>懂模型</strong>：知道不同模型的差別</li><li><strong>懂驗證</strong>：判斷模型是不是真的可用（用基準、避免資料洩漏）</li><li><strong>懂展示</strong>：用 GitHub Pages 把成果公開、可重現</li></ul>
 <h2>學習歷程（作品卡）</h2>
+<div class="card"><span class="tag">期中書面報告・11/02</span><h3>乳癌良性與惡性分類：LDA、QDA 與 SVM 之比較</h3><p>用 569 筆乳癌細胞核特徵，比較 4 個模型。RBF-SVM 最好（準確率 97.66%、F1 0.968），兩種 SVM 的漏判都是 3 例。<br><a href="midterm.html">報告頁</a>｜<a href="reports/midterm_HW01_breast_cancer.pdf">報告 PDF</a></p></div>
 <div class="card"><span class="tag">W12・11/30</span><h3>遞迴神經網路 RNN：用血糖資料做 30 分鐘預測</h3><p>SimpleRNN、LSTM、GRU 和天真預測基準的比較。最佳是加入時刻的多變量 LSTM（RMSE 9.96 mg/dL，天真預測 13.98）。<br><a href="w12.html">作品頁</a>｜<a href="reports/W12_full_process.html">完整過程</a></p></div>
+<div class="card"><span class="tag">W14・12/14</span><h3>卷積神經網路 CNN：辨識日常物品、自己設計濾鏡與訓練迷你模型</h3><p>用預訓練 CNN 認咖啡、貓和我自己上傳的圖（也看到它會錯），再自己設計 3×3 濾鏡、訓練小 CNN 分辨鞋子和包包。<br><a href="w14.html">作品頁</a>｜<a href="reports/W14_recognition_full_process.html">辨識完整過程</a>｜<a href="reports/W14_filters_full_process.html">濾鏡與訓練完整過程</a></p></div>
 <div class="card"><span class="tag">W15・12/21</span><h3>傳統時間序列 vs. 遞迴神經網路</h3><p>CO₂ 資料上公平比較 SARIMA 和 LSTM。SARIMA 只有 4 個參數卻比較準（RMSE 0.945 vs. 1.731 ppm）。<br><a href="w15.html">作品頁</a>｜<a href="reports/W15_full_process.html">完整過程</a></p></div>
 <div class="card"><span class="tag">期末報告</span><h3>氣溫預測：SARIMA 和 LSTM 誰比較準？</h3><p>諾丁漢 1920–1939 月平均氣溫，預測最後 36 個月。SARIMA（1.204）略勝 LSTM（1.315），但最簡單的「同月份平均」也一樣好（1.190）。<br><a href="temperature.html">報告頁</a>｜<a href="reports/temperature_full_process.html">完整過程</a></p></div>
-<p class="small">其他週次（W1、W2、W4–W6、W9–W11、W14）的作品之後會陸續補上。</p>
+<p class="small">其他週次（W2、W4–W6、W9–W11）的作品之後會陸續補上。</p>
 <h2>資料與倫理說明</h2>
 <p class="small">這個網站沒有放任何可辨識個資。W12 的血糖資料是教學用模擬資料，不是真實病人資料；W15 的 CO₂ 資料來自 statsmodels 的公開資料集；期末報告的氣溫資料是 R 的公開資料集 nottem。每個作品頁都有寫資料來源和限制。</p>
 <h2>電子履歷</h2><p>技能摘要和代表作品請看 <a href="resume.html">履歷頁</a>。</p></main><footer>輔仁大學 跨領域學院 機器學習 DTG0013027（115-1）｜林庭羽</footer></body></html>
